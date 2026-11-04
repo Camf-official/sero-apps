@@ -1,0 +1,13 @@
+[Adblock Plus 2.0]
+! Title: Decacorn Hotfix
+! Description: 데카콘 앱이 항상 구독하는 작은 목록. 깨진 사이트 예외와 유튜브 수정을 앱 업데이트 없이 배포한다.
+! Homepage: https://camf-official.github.io/sero-apps/decacorn/
+! Expires: 2 hours
+! Version: 2026110501
+!
+! 쓰는 법
+! - 앱은 이 목록을 2시간마다 확인하고, 바뀌었으면 바로 다시 컴파일한다. GitHub Pages 캐시(10분)를 더해 늦어도 2시간 10분 안에 퍼진다.
+! - 다른 구독 목록의 차단을 풀려면 @@ 예외, 숨김 예외는 #@#, 유튜브 응답 수정은 ##+js(...) 스크립틀릿.
+! - 규칙 하나가 잘못되면 차단기 전체 컴파일이 실패할 수 있으니, 올리기 전에 DecacornCore 의 decacorn-cli 로 컴파일해 볼 것.
+! - 고칠 때마다 Version 을 올린다.
+!
