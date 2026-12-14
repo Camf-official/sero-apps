@@ -17,7 +17,7 @@
 <h2>수집하는 정보</h2>
 <p>없습니다. 앱은 계정 생성, 로그인, 위치 정보, 광고 식별자, 분석 도구, 제3자 SDK를 사용하지 않습니다. 개발자 서버와는 아래 "세로 시리즈 다른 앱 목록"을 받을 때만 통신하며, 이때도 개인정보는 보내지 않습니다.</p>
 <h2>화면 전송</h2>
-<p>미러링은 iOS의 화면 공유(ReplayKit) 기능으로 사용자가 직접 시작합니다. 캡처된 화면은 iPhone에서 압축되어 <strong>같은 로컬 네트워크 안의 Apple TV로만</strong> 직접 전송되며, 인터넷으로 나가거나 어디에도 저장되지 않습니다. 미러링을 멈추면 전송도 즉시 끝납니다. 이를 위해 iPhone 앱은 iOS의 "로컬 네트워크" 권한을 요청하고, Bonjour로 같은 네트워크의 Apple TV를 찾습니다.</p>
+<p>미러링은 iOS의 화면 공유(ReplayKit) 기능으로 사용자가 직접 시작합니다. 캡처된 화면과 소리는 iPhone에서 처리되어 <strong>같은 로컬 네트워크 안의 Apple TV, 또는 사용자가 앱에 나온 주소로 연 브라우저로만</strong> 직접 전송되며, 인터넷으로 나가거나 어디에도 저장되지 않습니다. 브라우저 주소에는 iPhone마다 다른 접근 코드가 들어 있어, 그 주소를 아는 사람만 볼 수 있습니다. 미러링을 멈추면 전송도 즉시 끝납니다. 이를 위해 iPhone 앱은 iOS의 "로컬 네트워크" 권한을 요청하고, Bonjour로 같은 네트워크의 Apple TV를 찾습니다.</p>
 <h2>세로 시리즈 다른 앱 목록</h2>
 <p>Apple TV 앱을 켜면 설정의 "세로 시리즈 다른 앱"에 보여 줄 앱 목록과 아이콘을 개발자 서버(tvos.by.camp)에서 받아 옵니다. 이 요청에는 개인정보나 기기 식별자가 들어 있지 않고, 개발자는 접속 기록을 따로 수집하거나 보관하지 않습니다. 목록에서 앱을 고르면 Apple TV의 App Store가 열릴 뿐입니다.</p>
 <h2>기기 내 저장 데이터</h2>
@@ -33,7 +33,7 @@
 <h2>Information we collect</h2>
 <p>None. The apps have no accounts, no sign-in, no location access, no advertising identifiers, no analytics, and no third-party SDKs. They contact the developer's server only to fetch the "More Vertical apps" list described below, and send no personal data when they do.</p>
 <h2>Screen transmission</h2>
-<p>Mirroring uses iOS screen sharing (ReplayKit) and is started by you. The captured screen is compressed on the iPhone and sent <strong>directly to the Apple TV on your local network only</strong>; it never leaves your network and is never stored. Stopping the mirroring ends the transmission immediately. For this the iPhone app asks for the iOS "Local Network" permission and uses Bonjour to find Apple TVs on the network.</p>
+<p>Mirroring uses iOS screen sharing (ReplayKit) and is started by you. The captured screen and sound are processed on the iPhone and sent <strong>directly only to the Apple TV, or to a browser that you opened at the address shown in the app, on your local network</strong>; they never leave your network and are never stored. The browser address contains an access code unique to your iPhone, so only someone who knows it can watch. Stopping the mirroring ends the transmission immediately. For this the iPhone app asks for the iOS "Local Network" permission and uses Bonjour to find Apple TVs on the network.</p>
 <h2>More Vertical apps</h2>
 <p>When the Apple TV app starts, it downloads the list of apps and icons shown under "More Vertical apps" in Settings from the developer's server (tvos.by.camp). The request carries no personal data or device identifiers, and the developer does not collect or keep access logs. Choosing an app in that list only opens the Apple TV's App Store.</p>
 <h2>Data stored on your devices</h2>
